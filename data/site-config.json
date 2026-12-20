@@ -1,0 +1,71 @@
+{
+  "accessCode": "ZCODE-2026",
+  "adminCode": "ZADMIN-2026",
+  "background": {
+    "url": "local:background-1797611480031-d2zycecmqu8",
+    "sourceType": "local",
+    "trimStart": 0,
+    "trimEnd": 0,
+    "muted": false,
+    "rotate": 270,
+    "crop": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    }
+  },
+  "textVideo": {
+    "url": "local:text-1797611493000-qwsb0ri1k2m",
+    "sourceType": "local",
+    "trimStart": 0,
+    "trimEnd": 0,
+    "muted": true,
+    "rotate": 0,
+    "crop": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    }
+  },
+  "disabledServers": [],
+  "customServers": [
+    {
+      "id": "csmxtb8plxvysh",
+      "name": "VIDSCR",
+      "urlTemplate": "https://vidsrc.cc/embed/anime/{id}/{ep}/{audio}",
+      "idType": "mal",
+      "subValue": "sub",
+      "dubValue": "dub",
+      "note": "NEW1"
+    },
+    {
+      "id": "csmxtbrusgebr9",
+      "name": "VIDSCR.SH",
+      "urlTemplate": "https://www.2embed.cc/embedtv/anime?mal={id}&ep={ep}",
+      "idType": "mal",
+      "subValue": "sub",
+      "dubValue": "dub",
+      "note": "NEW"
+    },
+    {
+      "id": "csmxtbu6owknvg",
+      "name": "VIDJOY",
+      "urlTemplate": "https://player.vidfast.vc/embed/anime/{id}/{ep}/{ep}",
+      "idType": "mal",
+      "subValue": "sub",
+      "dubValue": "dub",
+      "note": "NEW"
+    }
+  ],
+  "matureContent": true,
+  "adminGirl": {
+    "enabled": true,
+    "character": {
+      "name": "Esdeath",
+      "series": "Akame ga Kill!",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b65239-2S3t2vSyUew9.png"
+    }
+  }
+}
